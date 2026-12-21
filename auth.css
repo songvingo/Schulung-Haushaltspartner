@@ -1,0 +1,43 @@
+/* Anmeldung, Konto und Mitarbeiterverwaltung */
+#gate { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px max(16px, env(safe-area-inset-right, 0px)) 24px max(16px, env(safe-area-inset-left, 0px)); background: var(--surface-2); }
+#gate[hidden] { display: none; }
+.gate-card { width: 100%; max-width: 420px; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); padding: 28px 24px; display: grid; gap: 18px; border-top: 6px solid var(--accent); }
+.gate-brand { display: flex; align-items: center; gap: 12px; }
+.gate-brand img { width: 44px; height: 44px; flex: none; }
+.gate-brand b { font: 800 19px/1.15 var(--font-display); color: var(--brand-strong); display: block; }
+.gate-brand small { display: block; color: var(--muted); font-size: 13.5px; }
+.gate-card h1 { font-size: 24px; }
+.gate-card p.lead { color: var(--muted); font-size: 15.5px; }
+.hp-form { display: grid; gap: 14px; }
+.hp-field { display: grid; gap: 6px; }
+.hp-field label { font-weight: 700; font-size: 14.5px; }
+.hp-field input[type=text], .hp-field input[type=email], .hp-field input[type=password] { width: 100%; min-height: 48px; padding: 10px 14px; font: 400 16px/1.3 var(--font-body); color: var(--fg); background: #fff; border: 2px solid var(--line); border-radius: 12px; }
+.hp-field input:focus { border-color: var(--brand); outline: none; box-shadow: 0 0 0 3px var(--brand-soft); }
+.hp-row { display: flex; gap: 8px; align-items: stretch; }
+.hp-row input { flex: 1; min-width: 0; }
+.hp-check { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 15px; cursor: pointer; }
+.hp-check input { width: 22px; height: 22px; accent-color: var(--brand); flex: none; }
+.hp-msg { min-height: 1.3em; font-size: 14.5px; color: var(--muted); }
+.hp-msg.err { color: var(--danger); font-weight: 600; }
+.hp-msg.ok { color: var(--brand-strong); font-weight: 600; }
+.hp-help { font-size: 14px; color: var(--muted); }
+.btn.danger { background: var(--danger); border-color: var(--danger); color: #fff; }
+.btn.small { min-height: 44px; padding: 8px 16px; font-size: 14.5px; }
+.who-btn { margin-left: auto; display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px 0 6px; font: 600 14px/1.2 var(--font-body); color: inherit; background: transparent; border: 1px solid var(--line); border-radius: 999px; cursor: pointer; min-width: 0; }
+.who-btn:hover { border-color: var(--brand); }
+.who-btn img { width: 30px; height: 30px; border-radius: 50%; flex: none; }
+.who-btn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 150px; }
+@media (max-width: 560px) { .who-btn { order: 2; font-size: 12.5px; } .who-btn span { max-width: 90px; } }
+
+.hp-modal { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: max(12px, env(safe-area-inset-top, 0px)) max(12px, env(safe-area-inset-right, 0px)) max(12px, env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px)); background: rgba(21, 39, 28, .55); overflow-y: auto; }
+.hp-modal[hidden] { display: none; }
+.hp-box { width: 100%; max-width: 480px; max-height: 100%; overflow-y: auto; background: var(--surface); border-radius: 20px; padding: 22px 20px; display: grid; gap: 16px; box-shadow: 0 12px 40px rgba(0, 0, 0, .3); }
+.hp-box h2 { font-size: 21px; }
+.hp-box-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.hp-x { flex: none; min-width: 44px; min-height: 44px; border: 1px solid var(--line); background: transparent; border-radius: 12px; font-size: 18px; cursor: pointer; color: var(--fg); }
+.hp-creds { background: var(--surface-2); border: 1px dashed var(--brand); border-radius: 14px; padding: 14px 16px; display: grid; gap: 4px; font-size: 15.5px; overflow-wrap: anywhere; }
+.hp-creds code { font: 700 17px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--brand-strong); user-select: all; }
+.hp-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.hp-actions .btn { flex: 1 1 160px; }
+td .btn.small { white-space: nowrap; }
+.rowact { display: flex; flex-wrap: wrap; gap: 8px; }
