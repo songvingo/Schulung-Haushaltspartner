@@ -1,0 +1,31 @@
+/* Impressum und Datenschutzerklärung */
+.lg-top { background: var(--header-bg); color: var(--header-fg); border-bottom: 1px solid var(--line); box-shadow: inset 0 4px 0 var(--accent); }
+.lg-top .inner { display: flex; align-items: center; gap: 12px; min-height: 72px; padding-block: 12px; flex-wrap: wrap; }
+.lg-top img { width: 40px; height: 40px; flex: none; }
+.lg-top b { font: 800 18px/1.1 var(--font-display); display: block; color: var(--brand-strong); }
+.lg-top small { display: block; color: var(--muted); font-size: 13px; }
+.lg-top .btn { margin-left: auto; }
+
+.lg-main { padding-block: clamp(24px, 4vw, 44px) 48px; }
+.lg-main .inner { max-width: 760px; }
+.lg-main h1 { font-size: clamp(28px, 5vw, 38px); margin-bottom: 8px; }
+.lg-main h2 { font-size: clamp(19px, 2.6vw, 22px); margin-top: 34px; margin-bottom: 8px; color: var(--brand-strong); }
+.lg-main h3 { font-size: 17px; margin-top: 22px; margin-bottom: 4px; }
+.lg-main p { margin: 0 0 12px; max-width: 68ch; }
+.lg-main ul { margin: 0 0 12px; padding-left: 22px; max-width: 68ch; }
+.lg-main li { margin-bottom: 6px; }
+.lg-main address { font-style: normal; margin: 0 0 12px; }
+.lg-main a { color: var(--brand-strong); }
+.lg-stand { color: var(--muted); font-size: 14.5px; }
+.lg-note { background: var(--surface-2); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 0 0 12px; }
+.lg-note p:last-child { margin-bottom: 0; }
+
+.lg-foot { border-top: 1px solid var(--line); padding-block: 20px 32px; }
+.lg-foot .inner { max-width: 760px; color: var(--muted); font-size: 14.5px; display: flex; flex-wrap: wrap; align-items: center; gap: 0 18px; }
+.lg-foot a, .lg-foot span { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Rechtliche Links in der App und auf der Anmeldeseite */
+.legal-links { display: flex; flex-wrap: wrap; gap: 0 16px; margin-top: 2px; }
+.legal-links a { color: inherit; display: inline-flex; align-items: center; min-height: 44px; }
+.gate-legal { text-align: center; font-size: 14px; color: var(--muted); margin-top: 6px; }
+.gate-legal a { color: var(--brand-strong); display: inline-flex; align-items: center; min-height: 44px; }

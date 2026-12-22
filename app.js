@@ -422,7 +422,8 @@
     else body = startView();
     app.innerHTML = headerHtml(v) +
       '<main class="wrap"><div class="inner">' + body + '</div></main>' +
-      '<footer class="wrap"><div class="inner foot">Haushaltspartner · Wilhelm Busch Str. 6, 30167 Hannover · Tel. 05109 2638603</div></footer>';
+      '<footer class="wrap"><div class="inner foot">Haushaltspartner · Wilhelm Busch Str. 6, 30167 Hannover · Tel. 0511 57092670' +
+      '<span class="legal-links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutzerklärung</a></span></div></footer>';
     setHdr();
     if (window.HP && HP.hydrateMedia) HP.hydrateMedia(app);
     if (y) window.scrollTo(0, y);

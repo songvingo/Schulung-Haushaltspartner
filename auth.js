@@ -52,7 +52,8 @@
   function showGate(html) {
     document.getElementById('app').hidden = true;
     gate.hidden = false;
-    gate.innerHTML = '<div class="gate-card">' + brandHtml() + html + '</div>';
+    gate.innerHTML = '<div class="gate-card">' + brandHtml() + html +
+      '<p class="gate-legal"><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutzerklärung</a></p></div>';
     var first = gate.querySelector('input');
     if (first) first.focus({ preventScroll: true });
   }
