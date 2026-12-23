@@ -5,64 +5,64 @@
   /* ---------- Schulungsinhalt: 10 Tage, 40 Module à 45 Minuten ---------- */
   const DAYS = [
     { t: 'Alltagsbegleitung und Betreuung', g: 'house', mods: [
-      ['Was ist Alltagsbegleitung?', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Was ist Betreuung – Arten & Leistungen von Betreuung', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Grundhaltung der Betreuungsarbeit', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Betreuungsleistungen nach § 45 SGB XI', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.']
+      ['Was ist Alltagsbegleitung?', 'Du kannst erklären, was Alltagsbegleitung ausmacht, wo sie stattfindet und wo die Grenze zur Pflege verläuft.'],
+      ['Was ist Betreuung – Arten & Leistungen von Betreuung', 'Du kennst die Arten und Leistungen von Betreuung und kannst Betreuung, Pflege und Hauswirtschaft voneinander unterscheiden.'],
+      ['Grundhaltung der Betreuungsarbeit', 'Du verstehst, was Wertschätzung, Empathie und Echtheit in der täglichen Arbeit bedeuten, und erkennst sie in konkreten Situationen wieder.'],
+      ['Betreuungsleistungen nach § 45 SGB XI', 'Du kannst Pflegegeld, Pflegesachleistung, Entlastungsbetrag und Kombileistung auseinanderhalten und weißt, welche Leistung wofür gedacht ist.']
     ]},
     { t: 'Recht, Alter und Erkrankungen', g: 'doc', mods: [
-      ['Rechtliche Rahmenbedingungen', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Das Alter und altersbedingte Veränderungen', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Behinderungen und Einschränkungen', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Chronische Erkrankungen', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.']
+      ['Rechtliche Rahmenbedingungen', 'Du kennst die acht Artikel der Pflege-Charta und weißt, was sie für dein Verhalten im Einsatz bedeuten.'],
+      ['Das Alter und altersbedingte Veränderungen', 'Du kannst beschreiben, was beim Älterwerden im Körper passiert, und unterscheidest kalendarisches, biologisches, soziales und funktionales Alter.'],
+      ['Behinderungen und Einschränkungen', 'Du kennst die Formen von Behinderung und weißt, wie du Menschen mit körperlichen, sensorischen oder kognitiven Einschränkungen begegnest.'],
+      ['Chronische Erkrankungen', 'Du kennst die häufigsten chronischen Erkrankungen im Alter – von Asthma und COPD über Herzinsuffizienz bis zum Schlaganfall – und ihre Anzeichen.']
     ]},
     { t: 'Erkrankungen verstehen', g: 'heart', mods: [
-      ['Psychische Erkrankungen', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Demenz', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Parkinson/Bewegungsapparat', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Diabetes Mellitus', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.']
+      ['Psychische Erkrankungen', 'Du erkennst Anzeichen von Depression und von Alkohol- oder Medikamentenmissbrauch und weißt, wie du im Alltag angemessen darauf reagierst.'],
+      ['Demenz', 'Du kennst die Formen und Schweregrade der Demenz und weißt, wie du den Alltag mit betroffenen Menschen gestaltest.'],
+      ['Parkinson/Bewegungsapparat', 'Du weißt, wie sich Parkinson äußert, und kennst die häufigsten Erkrankungen des Bewegungsapparats.'],
+      ['Diabetes Mellitus', 'Du verstehst den Unterschied zwischen Typ 1 und Typ 2, erkennst typische Symptome und weißt, worauf du im Alltag achtest.']
     ]},
     { t: 'Aktivierung, Krisen und Kommunikation', g: 'bulb', mods: [
-      ['Zusätzliche Betreuung & Aktivierung von pflegebedürftigen Menschen', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Umgang mit Hilfsmitteln', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Umgang mit akuten Krisen & Notfallsituationen', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Verbale & nonverbale Kommunikation', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.']
+      ['Zusätzliche Betreuung & Aktivierung von pflegebedürftigen Menschen', 'Du kennst die Aufgaben zusätzlicher Betreuungskräfte nach § 53c SGB XI und die Anforderungen an die Qualifikation.'],
+      ['Umgang mit Hilfsmitteln', 'Du kennst die Rollatortypen und kannst eine betreute Person sicher im Umgang damit begleiten.'],
+      ['Umgang mit akuten Krisen & Notfallsituationen', 'Du kennst die Vitalwerte, setzt einen Notruf richtig ab und beherrschst stabile Seitenlage und Wiederbelebung.'],
+      ['Verbale & nonverbale Kommunikation', 'Du weißt, wie du verständlich sprichst und Körpersprache liest – auch bei Menschen mit Demenz.']
     ]},
     { t: 'Kommunikation und Konflikte', g: 'chat', mods: [
-      ['Das Kommunikationsquadrat', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Konflikte & Konfliktmanagement – Grundlagen', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Konflikte & Konfliktmanagement – Ansätze zur Lösung von Konflikten', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Schwierige Gespräche & Verhaltensauffälligkeiten', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.']
+      ['Das Kommunikationsquadrat', 'Du kannst die vier Seiten einer Nachricht unterscheiden und Rückmeldungen so geben, dass sie ankommen.'],
+      ['Konflikte & Konfliktmanagement – Grundlagen', 'Du erkennst, wie Konflikte entstehen, welche Arten es gibt und woran du sie frühzeitig bemerkst.'],
+      ['Konflikte & Konfliktmanagement – Ansätze zur Lösung von Konflikten', 'Du kannst einen Konflikt einordnen und ihn mit einem festen Ablauf Schritt für Schritt entschärfen.'],
+      ['Schwierige Gespräche & Verhaltensauffälligkeiten', 'Du behältst in schwierigen Gesprächen die Ruhe und kennst Techniken, um Situationen zu deeskalieren.']
     ]},
     { t: 'Angehörige, Konzepte und Versicherung', g: 'bucket', mods: [
-      ['Situation pflegender Angehöriger', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Betreuungskonzepte und -methoden', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Rolle der Helfenden – Der Handlungsauftrag', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Renten-, Pflege- & Krankenversicherung', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.']
+      ['Situation pflegender Angehöriger', 'Du verstehst, unter welchem Druck pflegende Angehörige stehen, und weißt, welche Entlastung es für sie gibt.'],
+      ['Betreuungskonzepte und -methoden', 'Du kennst Validation, Basale Stimulation, Snoezelen und die 10-Minuten-Aktivierung und weißt, wann welche Methode passt.'],
+      ['Rolle der Helfenden – Der Handlungsauftrag', 'Du kennst deinen Handlungsauftrag und findest die Balance zwischen dem Wohl der betreuten Person und deinen Aufgaben.'],
+      ['Renten-, Pflege- & Krankenversicherung', 'Du findest dich im Sozialversicherungssystem zurecht und kannst erklären, wie Pflegegrade festgestellt werden.']
     ]},
     { t: 'Selbstmanagement und Begleitung', g: 'shield', mods: [
-      ['Selbstmanagement & Selbstpflege', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Maßnahmen zur Betreuung, Begleitung & Struktur im Alltag: Das 3-Säulen-Modell', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Stressfreie Begleitung', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Burnout & Helfersyndrom', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.']
+      ['Selbstmanagement & Selbstpflege', 'Du kannst deine Aufgaben mit der Eisenhower-Matrix ordnen und kennst Wege, deine eigene Belastung im Blick zu behalten.'],
+      ['Maßnahmen zur Betreuung, Begleitung & Struktur im Alltag: Das 3-Säulen-Modell', 'Du kannst einen Tag mit Bewegung, Struktur sowie Licht und Farbe so gestalten, dass er der betreuten Person guttut.'],
+      ['Stressfreie Begleitung', 'Du verstehst, wie Stress entsteht, und kennst Strategien, um im Einsatz gelassen zu bleiben.'],
+      ['Burnout & Helfersyndrom', 'Du erkennst die Phasen eines Burnouts und merkst rechtzeitig, wenn Helfen zur Belastung wird.']
     ]},
     { t: 'Dokumentation, Biographie und Hygiene', g: 'sun', mods: [
-      ['Dokumentation', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
+      ['Dokumentation', 'Du weißt, was du wo dokumentierst, wer dafür verantwortlich ist und worauf es dabei ankommt.'],
       ['Biographiearbeit', 'Du übst die Biographiearbeit praktisch im Rollenspiel mit einer Kollegin und lernst, was die betreute Person braucht.'],
-      ['Grundlagen der Hygiene', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Grundlagen der Reinigung', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.']
+      ['Grundlagen der Hygiene', 'Du kennst die Übertragungswege von Krankheitserregern und beherrschst die richtige Händehygiene.'],
+      ['Grundlagen der Reinigung', 'Du kennst Schmutzarten, Reinigungsarten und Reinigungsverfahren und arbeitest dabei rückenschonend.']
     ]},
     { t: 'Reinigung und Pflege', g: 'cross', mods: [
-      ['Reinigungs- & Pflegemittel', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Reinigung & Pflege von Wohnräumen', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Reinigung im Sanitärbereich', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Reinigung & Pflege ausgewählter Materialien', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.']
+      ['Reinigungs- & Pflegemittel', 'Du weißt, welches Mittel wofür geeignet ist, was darin steckt und wie du sicher damit umgehst.'],
+      ['Reinigung & Pflege von Wohnräumen', 'Du kannst Räume in der richtigen Reihenfolge reinigen – von Abstauben und Feuchtwischen bis zur Grundreinigung.'],
+      ['Reinigung im Sanitärbereich', 'Du reinigst Bad und WC hygienisch korrekt und weißt, welche Materialien keine Säure vertragen.'],
+      ['Reinigung & Pflege ausgewählter Materialien', 'Du weißt, wie Glas, Keramik, Holz, Metall, Leder und Textilien richtig behandelt werden.']
     ]},
     { t: 'Textilien, Küche und Ernährung', g: 'check', mods: [
-      ['Reinigung & Pflege von Textilien', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Ausbesserungsarbeiten', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Küchen- & Lebensmittelhygiene', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.'],
-      ['Ernährung im Alter', 'Die Lernziele ergänzt Haushaltspartner zusammen mit dem Lernmaterial.']
+      ['Reinigung & Pflege von Textilien', 'Du wählst das passende Waschmittel, wäschst hygienisch und richtest einen guten Bügelarbeitsplatz ein.'],
+      ['Ausbesserungsarbeiten', 'Du kannst Knöpfe und Aufhänger annähen und kleine Löcher stopfen.'],
+      ['Küchen- & Lebensmittelhygiene', 'Du kennst die Regeln der Lebensmittelhygiene und erkennst Vorratsschädlinge im Haushalt.'],
+      ['Ernährung im Alter', 'Du kennst die Ernährungsempfehlungen für ältere Menschen und weißt, wie sich eine Demenz auf Essen und Trinken auswirkt.']
     ]}
   ];
 
@@ -82,7 +82,168 @@
   const TOTAL = MODS.length;
 
   /* ---------- Aufgaben: werden mit dem Lernmaterial je Modul ergänzt (Format: [Frage, [richtige Antwort, falsch, falsch], Erklärung]) ---------- */
-  const QUIZ = [];
+  const QUIZ = [
+  /* 1 */ [
+    ["Welche Aufgabe gehört NICHT zur Alltagsbegleitung?", ["Medizinische Behandlungspflege, zum Beispiel eine Wunde versorgen", "Gemeinsam einkaufen gehen", "Zuhören und sich unterhalten"], "Alltagshelfer leisten keine medizinische Behandlungspflege. Dafür sind Pflegefachkräfte zuständig."],
+    ["Für wen ist Alltagsbegleitung da?", ["Für die betreute Person und für ihre Angehörigen", "Nur für die betreute Person", "Nur für die Angehörigen"], "Alltagshelfer entlasten die pflegenden Angehörigen und fördern zugleich die betreute Person."]
+  ],
+  /* 2 */ [
+    ["Was unterscheidet Betreuung von Pflege?", ["Betreuung richtet sich auf Alltag und Teilhabe, Pflege auf körperbezogene und medizinische Hilfe", "Betreuung findet nur im Heim statt, Pflege nur zu Hause", "Es gibt keinen Unterschied, beide Begriffe meinen dasselbe"], "Betreuung unterstützt den Alltag und die Teilhabe. Körperbezogene und medizinische Aufgaben gehören zur Pflege."],
+    ["Was gehört zur hauswirtschaftlichen Versorgung?", ["Einkaufen, kochen und die Wohnung sauber halten", "Den Blutdruck messen", "Medikamente stellen"], "Die hauswirtschaftliche Versorgung umfasst die Arbeiten im Haushalt. Medizinische Aufgaben gehören nicht dazu."]
+  ],
+  /* 3 */ [
+    ["Was bedeutet Empathie in der Betreuungsarbeit?", ["Sich in die Lage der anderen Person hineinversetzen, ohne die eigene Sicht aufzugeben", "Immer der gleichen Meinung sein wie die betreute Person", "Die eigenen Gefühle vollständig ausblenden"], "Empathie heißt mitfühlen, nicht mitleiden. Du bleibst dabei handlungsfähig."],
+    ["Was ist mit Echtheit gemeint?", ["Dass dein Verhalten zu dem passt, was du wirklich denkst und fühlst", "Dass du immer gute Laune zeigst", "Dass du niemals Fehler zugibst"], "Echtheit bedeutet, sich nicht zu verstellen. Menschen spüren sehr genau, ob jemand aufrichtig ist."]
+  ],
+  /* 4 */ [
+    ["Was ist der Entlastungsbetrag?", ["Ein monatlicher Betrag, mit dem zum Beispiel Betreuungs- und Haushaltsleistungen bezahlt werden können", "Eine einmalige Zahlung beim Umzug ins Pflegeheim", "Ein Zuschuss zur privaten Krankenversicherung"], "Der Entlastungsbetrag nach § 45b SGB XI steht monatlich zur Verfügung und kann für anerkannte Angebote im Alltag eingesetzt werden."],
+    ["Was ist die Kombileistung?", ["Pflegegeld und Pflegesachleistung werden anteilig zusammen genutzt", "Zwei Pflegedienste arbeiten gleichzeitig", "Das Pflegegeld wird doppelt ausgezahlt"], "Wer nur einen Teil der Sachleistung nutzt, bekommt den Rest anteilig als Pflegegeld."]
+  ],
+  /* 5 */ [
+    ["Wie viele Artikel hat die Pflege-Charta?", ["Acht", "Vier", "Zwölf"], "Die Pflege-Charta fasst die Rechte hilfe- und pflegebedürftiger Menschen in acht Artikeln zusammen."],
+    ["Was besagt Artikel 2 der Pflege-Charta?", ["Jeder Mensch hat das Recht auf körperliche und seelische Unversehrtheit, Freiheit und Sicherheit", "Jeder Mensch hat Anspruch auf ein Einzelzimmer", "Jeder Mensch muss täglich an Gruppenangeboten teilnehmen"], "Artikel 2 schützt vor Gewalt, Zwang und Vernachlässigung – körperlich wie seelisch."]
+  ],
+  /* 6 */ [
+    ["Was ist mit dem kalendarischen Alter gemeint?", ["Die Anzahl der gelebten Jahre", "Der Zustand des Körpers", "Die Rolle im sozialen Umfeld"], "Das kalendarische Alter zählt nur die Jahre. Über den Zustand eines Menschen sagt es wenig aus."],
+    ["Eine 80-Jährige wandert regelmäßig und ist körperlich sehr fit. Was zeigt das?", ["Kalendarisches und funktionales Alter können weit auseinanderliegen", "Ihr Geburtsdatum muss falsch sein", "Mit 80 Jahren ist niemand mehr alt"], "Wie fit jemand ist, hängt nicht allein von den Lebensjahren ab."]
+  ],
+  /* 7 */ [
+    ["Was ist eine sensorische Behinderung?", ["Eine Einschränkung der Sinne, zum Beispiel beim Sehen oder Hören", "Eine Einschränkung der Beweglichkeit", "Eine Einschränkung des Denkens und Erinnerns"], "Sensorisch bezieht sich auf die Sinne. Beweglichkeit ist körperlich, Denken und Erinnern kognitiv."],
+    ["Wie begegnest du einer Person mit einer kognitiven Behinderung am besten?", ["In einfacher, klarer Sprache und mit genügend Zeit", "Möglichst laut und schnell", "Du sprichst mit der Begleitperson statt mit ihr"], "Sprich immer die Person selbst an – in einfacher Sprache und ohne Zeitdruck."]
+  ],
+  /* 8 */ [
+    ["Was ist ein typisches Anzeichen für einen Schlaganfall?", ["Plötzlich hängender Mundwinkel, Lähmung einer Körperseite oder verwaschene Sprache", "Langsam zunehmende Vergesslichkeit über Monate", "Juckreiz an den Händen"], "Diese Anzeichen treten plötzlich auf. Dann sofort den Notruf 112 wählen – jede Minute zählt."],
+    ["Was ist COPD?", ["Eine dauerhafte Verengung der Atemwege, meist nach jahrelangem Rauchen", "Eine Herzerkrankung", "Eine Form der Demenz"], "COPD ist eine chronisch obstruktive Lungenerkrankung. Die Atemwege sind dauerhaft verengt."]
+  ],
+  /* 9 */ [
+    ["Welches Anzeichen spricht für eine Depression?", ["Anhaltende Niedergeschlagenheit, Antriebslosigkeit und Interessenverlust über mehrere Wochen", "Ein schlechter Tag nach einer unangenehmen Nachricht", "Gelegentliche Müdigkeit am Nachmittag"], "Entscheidend ist die Dauer. Eine Depression hält über Wochen an und betrifft den ganzen Alltag."],
+    ["Eine betreute Person wirkt seit Wochen niedergeschlagen. Wie verhältst du dich?", ["Zuhören, sie ernst nehmen und deine Beobachtung an die Leitung weitergeben", "Sie auffordern, sich zusammenzureißen", "Das Thema wechseln und nichts sagen"], "Du musst nichts lösen. Zuhören und die Beobachtung weitergeben ist genau richtig."]
+  ],
+  /* 10 */ [
+    ["Welche Demenzform ist die häufigste?", ["Die Alzheimer-Demenz", "Die Lewy-Body-Demenz", "Die frontotemporale Demenz"], "Rund zwei Drittel aller Demenzerkrankungen sind Alzheimer-Demenzen."],
+    ["Eine Frau mit Demenz sucht ihre längst verstorbene Mutter. Was tust du?", ["Du gehst auf ihr Gefühl ein und lenkst behutsam auf etwas Angenehmes", "Du erklärst ihr, dass die Mutter seit Jahren tot ist", "Du überhörst die Frage"], "Die Wahrheit würde den Verlust immer wieder neu auslösen. Das Gefühl dahinter ist echt – darauf gehst du ein."]
+  ],
+  /* 11 */ [
+    ["Welches Anzeichen ist typisch für Parkinson?", ["Zittern in Ruhe, steife Muskeln und verlangsamte Bewegungen", "Plötzlicher hoher Fieberanstieg", "Starker Juckreiz am ganzen Körper"], "Ruhezittern, Steifheit und verlangsamte Bewegungen sind die Leitsymptome."],
+    ["Wie unterstützt du eine Person mit Parkinson beim Gehen?", ["Du gibst ihr Zeit, sorgst für freie Wege und drängst nicht zur Eile", "Du ziehst sie am Arm, damit es schneller geht", "Du lässt sie allein, damit sie übt"], "Zeitdruck verschlimmert die Bewegungsblockaden. Freie Wege beugen Stürzen vor."]
+  ],
+  /* 12 */ [
+    ["Was unterscheidet Diabetes Typ 1 von Typ 2?", ["Bei Typ 1 stellt der Körper kein Insulin mehr her, bei Typ 2 wirkt das Insulin schlechter", "Typ 1 betrifft nur Kinder, Typ 2 nur Männer", "Typ 1 ist heilbar, Typ 2 nicht"], "Typ 1 ist ein Insulinmangel, Typ 2 beginnt mit einer Insulinresistenz."],
+    ["Eine Person mit Diabetes wird plötzlich zittrig, schwitzt und wirkt verwirrt. Was liegt nahe?", ["Eine Unterzuckerung – sie braucht schnell etwas Zuckerhaltiges", "Sie hat zu viel getrunken", "Das ist nach dem Essen normal"], "Zittern, Schwitzen und Verwirrtheit sind typische Zeichen einer Unterzuckerung. Im Zweifel den Notruf wählen."]
+  ],
+  /* 13 */ [
+    ["Was regelt § 53c SGB XI?", ["Qualifikation und Anforderungen an zusätzliche Betreuungskräfte", "Die Höhe des Pflegegeldes", "Die Zulassung von Pflegeheimen"], "§ 53c SGB XI legt fest, welche Voraussetzungen zusätzliche Betreuungskräfte mitbringen müssen."],
+    ["Was gehört zu den Hauptaufgaben zusätzlicher Betreuungskräfte?", ["Betreuen, aktivieren und Gesellschaft leisten", "Medikamente verabreichen", "Pflegegrade festlegen"], "Betreuung und Aktivierung stehen im Mittelpunkt – medizinische Aufgaben gehören nicht dazu."]
+  ],
+  /* 14 */ [
+    ["Worin unterscheidet sich der Leichtgewichtrollator vom Standardrollator?", ["Er ist leichter und lässt sich einfacher transportieren", "Er hat keine Bremsen", "Er ist nur für draußen zugelassen"], "Leichtgewichtrollatoren sind handlicher, besonders beim Tragen und im Auto."],
+    ["Worauf achtest du beim Rollator vor jedem Einsatz?", ["Dass die Bremsen funktionieren und die Höhe passt", "Dass die Tasche gefüllt ist", "Dass er frisch poliert ist"], "Funktionierende Bremsen und die richtige Griffhöhe sind die wichtigsten Sicherheitspunkte."]
+  ],
+  /* 15 */ [
+    ["Welche Nummer wählst du im Notfall?", ["112", "110", "116117"], "112 ist der europaweite Notruf für Rettungsdienst und Feuerwehr."],
+    ["Eine Person ist bewusstlos, atmet aber normal. Was tust du?", ["Stabile Seitenlage und Notruf 112", "Sofort mit der Herzdruckmassage beginnen", "Sie aufsetzen und ihr Wasser geben"], "Bei vorhandener Atmung schützt die stabile Seitenlage die Atemwege. Herzdruckmassage nur ohne normale Atmung."]
+  ],
+  /* 16 */ [
+    ["Wie sprichst du mit einer Person, die schlecht hört?", ["Zugewandt, deutlich und in normaler Lautstärke", "So laut wie irgend möglich", "Von hinten, damit sie nicht erschrickt"], "Blickkontakt und deutliche Aussprache helfen mehr als Lautstärke. Schreien verzerrt die Laute."],
+    ["Welche Rolle spielt Körpersprache bei Menschen mit Demenz?", ["Eine große – Tonfall, Mimik und Berührung werden oft besser verstanden als Worte", "Gar keine", "Sie verwirrt die Person zusätzlich"], "Wenn Worte schwerer zugänglich werden, bleibt die Wirkung von Tonfall, Mimik und Berührung erhalten."]
+  ],
+  /* 17 */ [
+    ["Welche vier Seiten hat eine Nachricht nach Schulz von Thun?", ["Sachinhalt, Selbstkundgabe, Beziehung und Appell", "Anrede, Inhalt, Gruß und Unterschrift", "Sehen, Hören, Fühlen und Denken"], "Jede Äußerung enthält alle vier Seiten gleichzeitig – gesendet wie empfangen."],
+    ["Jemand sagt: „Es ist kalt hier.“ Du schließt daraufhin das Fenster. Auf welcher Seite hast du gehört?", ["Auf der Appellseite", "Auf der Sachseite", "Auf der Beziehungsseite"], "Du hast die Aussage als Aufforderung verstanden – das ist das Appell-Ohr."]
+  ],
+  /* 18 */ [
+    ["Was ist ein sozialer Konflikt?", ["Eine Spannung zwischen mindestens zwei Personen mit unvereinbaren Zielen", "Ein Widerstreit in einem selbst", "Jede Meinungsverschiedenheit ohne weitere Folgen"], "Beim sozialen Konflikt sind mehrere Personen beteiligt. Ein Widerstreit in einem selbst ist ein innerer Konflikt."],
+    ["Woran erkennst du einen schwelenden Konflikt früh?", ["An Rückzug, knappen Antworten und gereiztem Tonfall", "Nur daran, dass jemand laut wird", "Gar nicht, Konflikte kommen immer plötzlich"], "Lange bevor es laut wird, zeigen sich leise Zeichen. Wer sie bemerkt, kann früh gegensteuern."]
+  ],
+  /* 19 */ [
+    ["Was ist der erste Schritt, wenn ein Konflikt gelöst werden soll?", ["Den Konflikt benennen und verstehen, worum es wirklich geht", "Sofort eine Lösung vorschlagen", "Abwarten, bis er von selbst verschwindet"], "Ohne eine klare Diagnose zielt jede Lösung ins Leere."],
+    ["Warum sollten Konflikte nicht einfach ausgesessen werden?", ["Sie verschärfen sich meist und belasten die Zusammenarbeit", "Weil die Hausordnung es verbietet", "Weil sie sich immer von selbst lösen"], "Ungelöste Konflikte wachsen und wirken sich irgendwann auf die betreuten Menschen aus."]
+  ],
+  /* 20 */ [
+    ["Was hilft in einer angespannten Situation am ehesten?", ["Ruhig bleiben, zuhören und das Gefühl der anderen Person ansprechen", "Lauter werden als die andere Person", "Die eigene Position sofort durchsetzen"], "Wer ruhig bleibt und das Gefühl benennt, nimmt der Situation die Schärfe."],
+    ["Was bedeutet Deeskalation?", ["Eine Situation gezielt entspannen, bevor sie eskaliert", "Den Raum sofort verlassen", "Die andere Person festhalten"], "Deeskalation setzt früh an – durch Haltung, Sprache und Abstand."]
+  ],
+  /* 21 */ [
+    ["Welche Belastung trifft pflegende Angehörige besonders häufig?", ["Eine Mischung aus körperlicher, seelischer, sozialer und finanzieller Belastung", "Ausschließlich finanzielle Sorgen", "Meist gar keine, weil Pflege zu Hause leicht ist"], "Die Belastungen summieren sich über alle Lebensbereiche – das macht die Situation so schwer."],
+    ["Was entlastet pflegende Angehörige konkret?", ["Verhinderungspflege, Kurzzeitpflege und Angebote zur Unterstützung im Alltag", "Eine Erhöhung der Rente", "Ein Umzug in eine andere Stadt"], "Diese Leistungen schaffen Freiräume, damit Angehörige auch einmal Abstand bekommen."]
+  ],
+  /* 22 */ [
+    ["Was ist Validation?", ["Die Gefühle und die Wirklichkeit der betreuten Person anerkennen, statt sie zu korrigieren", "Jede Aussage auf ihre Richtigkeit prüfen", "Die Person zum Realitätstraining anleiten"], "Validation nimmt das Erleben ernst. Korrigieren führt meist nur zu Unruhe und Rückzug."],
+    ["Wofür steht die 10-Minuten-Aktivierung?", ["Kurze, regelmäßige Aktivierungseinheiten statt langer Programme", "Zehn Minuten Pause für die Betreuungskraft", "Ein Test, der zehn Minuten dauert"], "Kurze Einheiten passen besser zur Aufmerksamkeitsspanne und lassen sich leicht in den Tag einbauen."]
+  ],
+  /* 23 */ [
+    ["Was bedeutet personenorientierte Betreuung?", ["Die Bedürfnisse und die Lebensgeschichte der betreuten Person stehen im Mittelpunkt", "Der Dienstplan bestimmt den Ablauf", "Alle Betreuten bekommen dasselbe Programm"], "Nicht die Aufgabe steht im Mittelpunkt, sondern der Mensch mit seiner Geschichte."],
+    ["Der Wunsch der betreuten Person widerspricht deinem Auftrag. Was tust du?", ["Du suchst das Gespräch und klärst die Situation mit der Leitung", "Du entscheidest allein, was richtig ist", "Du überhörst den Wunsch"], "Solche Spannungen gehören dazu. Wichtig ist, sie anzusprechen statt sie allein auszutragen."]
+  ],
+  /* 24 */ [
+    ["Was ist der Unterschied zwischen Versicherung und Kasse?", ["Die Versicherung ist das übergeordnete Prinzip, die Kasse ist der Träger", "Es ist dasselbe", "Die Kasse ist staatlich, die Versicherung privat"], "Die Krankenversicherung ist das Prinzip, die AOK oder eine BKK sind Kassen als Träger."],
+    ["Wie wird ein Pflegegrad festgestellt?", ["Durch eine Begutachtung anhand von sechs Modulen", "Nach dem Alter der Person", "Nach der Höhe des Einkommens"], "Begutachtet wird, wie selbstständig jemand in sechs Lebensbereichen noch ist."]
+  ],
+  /* 25 */ [
+    ["Wonach ordnet die Eisenhower-Matrix Aufgaben?", ["Nach Wichtigkeit und Dringlichkeit", "Nach Dauer und Kosten", "Nach der Reihenfolge des Eingangs"], "Aus den beiden Achsen ergeben sich vier Felder: sofort tun, planen, abgeben, weglassen."],
+    ["Warum ist Selbstpflege Teil deiner Arbeit?", ["Nur wer auf sich achtet, kann andere dauerhaft gut begleiten", "Weil der Arbeitgeber es vorschreibt", "Gar nicht, das ist reine Privatsache"], "Erschöpfte Betreuungskräfte können nicht gut betreuen. Selbstpflege ist berufliche Grundlage."]
+  ],
+  /* 26 */ [
+    ["Welche drei Säulen gehören zum 3-Säulen-Modell?", ["Bewegung, Alltag sowie Licht und Farbe", "Ernährung, Schlaf und Medikamente", "Lesen, Rechnen und Schreiben"], "Die drei Säulen geben dem Tag Struktur, Bewegung und Orientierung."],
+    ["Wie setzt du die Säule Licht und Farbe um?", ["Tageslicht nutzen und Räume freundlich und kontrastreich gestalten", "Die Vorhänge geschlossen halten", "Nur farbloses Licht verwenden"], "Tageslicht stützt den Tag-Nacht-Rhythmus, Kontraste helfen bei der Orientierung."]
+  ],
+  /* 27 */ [
+    ["Was beschreibt das Stressmodell von Lazarus?", ["Dass erst die eigene Bewertung einer Situation entscheidet, ob Stress entsteht", "Dass Stress bei allen Menschen gleich wirkt", "Dass Stress nur körperliche Ursachen hat"], "Dieselbe Situation kann für die eine Person Stress sein und für die andere nicht."],
+    ["Was ist eine Coping-Strategie?", ["Eine Art, mit Belastung umzugehen", "Ein Medikament gegen Stress", "Eine Atemtechnik beim Sport"], "Coping heißt Bewältigung – zum Beispiel das Problem angehen oder die eigene Bewertung verändern."]
+  ],
+  /* 28 */ [
+    ["Was steht am Anfang eines Burnouts häufig?", ["Übermäßiger Einsatz und das Gefühl, unverzichtbar zu sein", "Gleichgültigkeit von Anfang an", "Eine körperliche Erkrankung"], "Burnout beginnt meist nicht mit Erschöpfung, sondern mit besonders hohem Einsatz."],
+    ["Was beschreibt das Helfersyndrom?", ["Das eigene Wohl wird dauerhaft hinter das Helfen gestellt", "Die Freude an der Arbeit mit Menschen", "Die Weigerung, anderen zu helfen"], "Helfen wird zur einzigen Quelle von Anerkennung – die eigenen Grenzen geraten aus dem Blick."]
+  ],
+  /* 29 */ [
+    ["Was gehört in die Dokumentation?", ["Sachliche Beobachtungen und die erbrachten Leistungen", "Persönliche Vermutungen über die Familie", "Nur Auffälligkeiten, sonst nichts"], "Dokumentiert wird, was beobachtet und getan wurde – sachlich und ohne Bewertung."],
+    ["Warum ist Dokumentation wichtig?", ["Sie macht die Arbeit nachvollziehbar und sichert alle Beteiligten ab", "Sie ist eine reine Formsache", "Sie dient der Bewertung der Kolleginnen"], "Was nicht dokumentiert ist, gilt im Zweifel als nicht geleistet."]
+  ],
+  /* 30 */ [
+    ["Wozu dient Biographiearbeit?", ["Die Lebensgeschichte kennenlernen, um Vorlieben und Gewohnheiten zu verstehen", "Lücken im Lebenslauf prüfen", "Die Pflegebedürftigkeit nachweisen"], "Wer die Geschichte eines Menschen kennt, versteht sein Verhalten und findet leichter einen Zugang."],
+    ["Wie beginnst du ein Biographiegespräch am besten?", ["Mit offenen Fragen und genügend Zeit", "Mit einem Fragebogen, den du zügig abarbeitest", "Mit Fragen nach Krankheiten"], "Offene Fragen laden zum Erzählen ein. Ein abgehakter Fragebogen tut das nicht."]
+  ],
+  /* 31 */ [
+    ["Wie lange muss ein Händedesinfektionsmittel mindestens einwirken?", ["30 Sekunden", "5 Sekunden", "3 Minuten"], "Erst nach etwa 30 Sekunden ist die Wirkung erreicht. Die Hände müssen so lange feucht bleiben."],
+    ["Was ist der häufigste Übertragungsweg für Krankheitserreger?", ["Die Hände", "Der Blickkontakt", "Die Raumtemperatur"], "Die meisten Erreger werden über die Hände weitergegeben. Deshalb ist Händehygiene so wirksam."]
+  ],
+  /* 32 */ [
+    ["Welche Faktoren bestimmen gemeinsam das Reinigungsergebnis?", ["Chemie, Mechanik, Temperatur und Zeit", "Allein das Reinigungsmittel", "Allein die Temperatur"], "Diese vier Faktoren wirken zusammen. Fehlt einer, müssen die anderen das ausgleichen."],
+    ["Wie arbeitest du rückenschonend?", ["Aufrecht, mit passender Gerätelänge und ohne den Rumpf zu verdrehen", "Möglichst tief gebeugt", "Schnell und mit viel Kraft"], "Die richtige Gerätelänge erspart dem Rücken das Bücken – über Jahre macht das den Unterschied."]
+  ],
+  /* 33 */ [
+    ["Warum darfst du Reinigungsmittel nicht mischen?", ["Es können gefährliche Gase entstehen", "Die Wirkung verdoppelt sich", "Es gibt nur Flecken"], "Besonders Chlorreiniger und saure Reiniger setzen zusammen giftiges Gas frei."],
+    ["Wofür steht die Dosierangabe auf der Flasche?", ["Für die Menge, die für ein gutes Ergebnis nötig ist – mehr reinigt nicht besser", "Für eine Mindestmenge, die man gern überschreiten darf", "Für den Preis pro Liter"], "Überdosierung hinterlässt Rückstände, belastet die Umwelt und kostet unnötig Geld."]
+  ],
+  /* 34 */ [
+    ["In welcher Reihenfolge reinigst du einen Raum?", ["Von oben nach unten", "Von unten nach oben", "Immer zuerst den Boden"], "Staub und Schmutz fallen nach unten. Der Boden kommt deshalb zum Schluss."],
+    ["Was gehört zur Grundreinigung und nicht zur Unterhaltsreinigung?", ["Fenster, Türen und Heizkörper", "Staubsaugen", "Das Bad feucht wischen"], "Die Unterhaltsreinigung hält den Alltag sauber, die Grundreinigung erfasst seltener gereinigte Bereiche."]
+  ],
+  /* 35 */ [
+    ["Welches Material verträgt keine sauren Reiniger?", ["Naturstein wie Marmor", "Keramikfliesen", "Edelstahl"], "Säure greift Naturstein an und macht die Oberfläche dauerhaft stumpf."],
+    ["Womit beginnst du die Reinigung im Bad?", ["Mit den saubersten Bereichen – das WC kommt zuletzt", "Mit dem WC", "Mit dem Boden"], "So verschleppst du keine Keime vom WC in den übrigen Raum."]
+  ],
+  /* 36 */ [
+    ["Wie pflegst du Rauleder, also Velours?", ["Trocken bürsten, ohne Wasser und ohne Pflegemilch", "Mit viel Wasser abwaschen", "Mit Scheuermilch behandeln"], "Wasser und Fettpflege verkleben die Fasern. Rauleder wird trocken aufgebürstet."],
+    ["Was tust du, bevor du ein Mittel auf einem unbekannten Material einsetzt?", ["An einer unauffälligen Stelle testen", "Großflächig auftragen", "Das Mittel unverdünnt verwenden"], "Ein kurzer Test an verdeckter Stelle verhindert dauerhafte Schäden."]
+  ],
+  /* 37 */ [
+    ["Was gehört zum hygienischen Waschen?", ["Eine ausreichend hohe Temperatur zusammen mit einem Vollwaschmittel", "Möglichst viel Weichspüler", "Kaltwäsche mit langem Programm"], "Erst Temperatur und Vollwaschmittel zusammen wirken keimreduzierend."],
+    ["Wonach richtest du die Waschtemperatur?", ["Nach dem Pflegeetikett im Textil", "Allein nach dem Verschmutzungsgrad", "Immer nach 60 Grad"], "Das Etikett nennt die Höchsttemperatur. Darüber droht ein dauerhafter Schaden."]
+  ],
+  /* 38 */ [
+    ["Warum lohnen sich kleine Ausbesserungen?", ["Kleidung bleibt länger nutzbar und vertraute Stücke gehen nicht verloren", "Weil Nähen vorgeschrieben ist", "Weil neue Kleidung nicht gekauft werden darf"], "Gerade für ältere Menschen hängen an einzelnen Kleidungsstücken oft Erinnerungen."],
+    ["Was brauchst du zum Annähen eines Knopfes?", ["Nadel, passendes Garn und eine Schere", "Nur Klebstoff", "Zwingend eine Nähmaschine"], "Ein kleines Nähset genügt. Knöpfe werden von Hand angenäht."]
+  ],
+  /* 39 */ [
+    ["Wie lagerst du rohes Fleisch im Kühlschrank?", ["Unten und getrennt von anderen Lebensmitteln", "Oben neben dem Obst", "In der Kühlschranktür"], "Unten ist es am kältesten. Getrennte Lagerung verhindert, dass Keime auf andere Lebensmittel übergehen."],
+    ["Woran erkennst du Vorratsschädlinge?", ["An Gespinsten, Löchern in Packungen und kleinen Käfern im Vorrat", "An beschlagenen Fenstern", "An einem vollen Kühlschrank"], "Gespinste in Mehl oder Müsli sind ein deutliches Zeichen. Befallene Vorräte gehören entsorgt."]
+  ],
+  /* 40 */ [
+    ["Wovon nehmen ältere Menschen besonders oft zu wenig auf?", ["Flüssigkeit", "Zucker", "Salz"], "Das Durstgefühl lässt im Alter nach. Regelmäßiges Anbieten von Getränken ist deshalb wichtig."],
+    ["Wie unterstützt du eine Person mit Demenz beim Essen?", ["Mit Ruhe, einem klaren Gedeck und gut erkennbaren Speisen", "Mit möglichst vielen Reizen am Tisch", "Indem du zum schnellen Essen anhältst"], "Weniger Ablenkung und guter Kontrast auf dem Teller helfen, das Essen zu erkennen und zu schaffen."]
+  ]
+  ];
   MODS.forEach(function (m, i) {
     m.q = (QUIZ[i] || []).map(function (q, qi) {
       return { id: m.id + 'q' + (qi + 1), text: q[0], opts: q[1], why: q[2] };
